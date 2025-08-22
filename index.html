@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Learning Journey</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="min-h-screen flex flex-col">
+  <header class="text-center mt-10 mb-6">
+    <h1 class="text-5xl font-extrabold text-purple-300 drop-shadow-lg">Learning Journey</h1>
+    <p class="text-purple-200 mt-2 text-xl">Web Development Bootcamp: Weeks 1 - 6</p>
+  </header>
+
+  <div class="flex justify-center gap-6 mb-10">
+    <button class="btn" id="homeBtn">🏠 Home</button>
+    <button class="btn" id="workBtn">💼 Work</button>
+    <button class="btn" id="toggleThemeBtn">🌗 Toggle Theme</button>
+  </div>
+
+  <main class="weekly-container">
+    <h3 class="text-center text-3xl font-extrabold mb-8 text-purple-400 drop-shadow">Weekly Breakdown</h3>
+
+    <div class="grid grid-cols-3 gap-6 mb-8">
+      <button class="week-btn" id="week1Btn">Week 1</button>
+      <button class="week-btn" id="week2Btn">Week 2</button>
+      <button class="week-btn" id="week3Btn">Week 3</button>
+      <button class="week-btn" id="week4Btn">Week 4</button>
+      <button class="week-btn" id="week5Btn">Week 5</button>
+      <button class="week-btn" id="week6Btn">Week 6</button>
+    </div>
+
+    <section id="weekDetails" class="text-purple-200 font-semibold text-lg leading-relaxed text-justify">
+      <p class="text-center italic">Click any week above to see the detailed tasks.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
